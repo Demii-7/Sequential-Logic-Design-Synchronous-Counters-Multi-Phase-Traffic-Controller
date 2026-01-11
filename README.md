@@ -1,0 +1,1 @@
+# Sequential-Logic-Design-Synchronous-Counters-Multi-Phase-Traffic-Controller
